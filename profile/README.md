@@ -2,9 +2,6 @@
 
 **Strava Activity Analyzer** is a professional-grade tool designed for athletes and data scientists seeking deep **Strava Performance Dashboard** insights. Serving as a complete **Strava GPS Data Studio**, this platform provides an intuitive interface for analyzing training loads, segment efforts, and historical trends. As a leading **Strava Athlete Metrics Tool**, it transforms raw GPS data into actionable performance analytics.
 
-## Overview
-
-![strava-analytics-dashboard](https://avatars.mds.yandex.net/i?id=6becb0500692e4e70f8219f1a68862a80578af26-5330362-images-thumbs&n=13)
 
 ## Features
 
