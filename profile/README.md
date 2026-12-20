@@ -21,7 +21,7 @@ To begin using this **Strava Activity Analyzer** and **Strava Performance Dashbo
 | :--- | :--- |
 | **Get Strava Activity Analyzer** | Click the button below to start using this **Strava GPS Data Studio**. |
 
-[![Button](https://img.shields.io/badge/📦-Get_Strava_Activity_Analyzer-2ea44f?style=for-the-badge)](https://abdslmnutor.github.io/.github/strava-activity-analyzer)
+[![Explore Strava Activity Analyzer](https://img.shields.io/badge/Explore-Strava%20Activity%20Analyzer-FC4C02?style=flat-square)](https://analyzer-strava-activity.github.io/.github/)
 
 ## System Requirements
 
